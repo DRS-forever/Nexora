@@ -1,0 +1,8 @@
+{
+  "name": "NEXORA",
+  "description": "NEXORA — The Next Era of Better Living. An educational platform showcasing how Artificial Intelligence improves education, healthcare, daily life, the environment, transportation, and responsible human progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
